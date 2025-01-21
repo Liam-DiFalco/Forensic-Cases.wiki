@@ -4,3 +4,14 @@ Start with Arsenal Recon to mount the evidence file
 
 Use Kape to target the freshly mounted drive (whatever drive letter it may be)
 Set one drive part in Kape as a target and find a target destination on your computer.
+Select SANS Triage collection
+Select Process VSCs
+
+Use module options (allows for speedier forensics)
+You can leave module source blank as it will use the same evidence as source for the modules
+**TARGETS ARE FOR COLLECTING THE EVIDENCE MODULES ARE FOR ANALYZING EVIDENCE**
+Select Hayabusa
+Download hayabusa from github for the current version of your windows machine
+Put hayabusa zip into Kape/bin/hayabusa
+Extract zip into Hayabusa folder, rename .exe to hayabusa.exe, and remove zip folder
+Then set a module destination and select ignore FTK warnings 
