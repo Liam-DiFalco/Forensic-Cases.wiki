@@ -21,6 +21,7 @@ Start with Arsenal Recon to mount the evidence file
 
 ### Using MFTecmd
 
+* In a windows command prompt:
 ~~~ 
 mftecmd -f ..\file\to\evidence\$mft --body .\ --body namewhatyouwant.body --blf --bdl C: 
 ~~~
