@@ -38,7 +38,7 @@ mftecmd -f ..\file\to\evidence\$mft --body .\ --body namewhatyouwant.body --blf 
 ~~~ 
 mactime -d -b mfttimelinefile.body -z UTC > mft1.csv
 ~~~
-    * try to use UTC always
+* try to use UTC always
 
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
 
