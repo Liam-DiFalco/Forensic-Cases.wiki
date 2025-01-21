@@ -16,3 +16,12 @@ Start with Arsenal Recon to mount the evidence file
 * Extract zip into Hayabusa folder, rename .exe to hayabusa.exe, and remove zip folder
 *Then set a module destination and select ignore FTK warnings 
 * **HIT EXECUTE!**
+
+### Using MFTecmd
+
+* mftecmd -f ..\file\to\evidence\$mft --body .\ --body namewhatyouwant.body --blf --bdl C:
+* * run this from the directory where you would like to store the .body file
+* * a body file is a intermediate file formate for metadata and a timeline.
+
+
+
