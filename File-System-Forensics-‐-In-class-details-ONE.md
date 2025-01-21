@@ -35,9 +35,7 @@ mftecmd -f ..\file\to\evidence\$mft --body .\ --body namewhatyouwant.body --blf 
 * -d - output in csv
 * -z - specify timezone
 * eg:
-  * ~~~
-mactime -d -b mfttimelinefile.body -z UTC > mft1.csv
-  * ~~~
+  * ~~~ mactime -d -b mfttimelinefile.body -z UTC > mft1.csv 
   * try to use UTC always
 
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
