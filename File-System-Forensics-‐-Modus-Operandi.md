@@ -20,8 +20,8 @@ Start with Arsenal Recon to mount the evidence file
 ### Using MFTecmd
 
 * mftecmd -f ..\file\to\evidence\$mft --body .\ --body namewhatyouwant.body --blf --bdl C:
-* * run this from the directory where you would like to store the .body file
-* * a body file is a intermediate file formate for metadata and a timeline.
+  * run this from the directory where you would like to store the .body file
+  * a body file is a intermediate file formate for metadata and a timeline.
 
 
 
