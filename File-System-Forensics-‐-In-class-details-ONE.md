@@ -40,6 +40,9 @@ mftecmd -f ..\file\to\evidence\$mft --body .\ --body namewhatyouwant.body --blf 
 ~~~ 
 mactime -d -b mfttimelinefile.body -z UTC > mft1.csv
 ~~~
+~~~
+sudo sed -i 's/\//\\/g' mft1.csv #this is to fix the backwards directory slashes /\
+~~~
 
 
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
