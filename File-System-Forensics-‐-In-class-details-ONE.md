@@ -43,7 +43,10 @@ mactime -d -b mfttimelinefile.body -z UTC > mft1.csv
 ~~~
 sudo sed -i 's/\//\\/g' mft1.csv                 #this is to fix the backwards directory slashes /\
 ~~~
-
+* to narrow down your search to a time frame add a time section in the generation of the .csv. EG:
+~~~ 
+mactime -d -b mfttimelinefile.body -z UTC 2023-11-01..2023-12-31 > mft2.csv
+~~~
 
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
 
