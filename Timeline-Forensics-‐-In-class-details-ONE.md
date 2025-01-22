@@ -90,7 +90,8 @@ psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(da
 
 * **Inode in timeline explorer shows the MFT record number on windows and on linux its INODE**
 * **macb in timeline explorer stands for Modified, Accessed, MFTRecordChange, Born(file/directorycreation)**
-  * If a malware drops a new file on the system one of the only macb entries will be is b or maybe M and B which would be within fractions of seconds apart from eachother
+  * If a malware drops a new file on the system one of the only macb entries will be is b or maybe M,c,B which would be within fractions of seconds apart from eachother
+  * theres alot of logic around macb so think think think think!
 
 ---
 
