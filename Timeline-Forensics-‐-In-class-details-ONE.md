@@ -64,9 +64,9 @@ database of well known executables that you can blacklist.
 
 EG:
 ~~~
-log2timeline.py --timezone UTC --parsers 'win7'--storage-file --storage-file kape.plaso /mnt/d/for480/kape/target/e/ 
+log2timeline.py --timezone UTC --parsers 'win7'--storage-file --storage-file kape.plaso /mnt/d/for480/kape/target/e/ #Everything on the machine
 
-log2timeline.py --parsers 'mactime' --storage-file kape.plaso mft.body
+log2timeline.py --parsers 'mactime' --storage-file kape.plaso mft.body #Everything off the mft.body file
 
-psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(date >= DATETIME('2023-11-01T00:00:00.000') AND date <= DATETIME('2023-12-31T00:00:00.000'))"
+psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(date >= DATETIME('2023-11-01T00:00:00.000') AND date <= DATETIME('2023-12-31T00:00:00.000'))" #everything process and FS related narrowed down to a time between a certain date and time
 ~~~
