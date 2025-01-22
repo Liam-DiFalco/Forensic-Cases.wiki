@@ -60,6 +60,7 @@ database of well known executables that you can blacklist.
 * --parsers
   * the artifacts to be analyzed
   * can reach from win7 to iOS for specific artifact types to use (jumplist, powershell, recyclebin, etc)
+  * you can use a variety of different parsers together using commas, you can exlude a feature of a parser with an ! and you can create your own custom parser selection by putting all the parsers and modules that you would like into a text file
 EG:
 ~~~
 log2timeline.py --timezone UTC --parsers 'win7'--storage-file --storage-file kape.plaso /mnt/d/for480/kape/target/e/ 
