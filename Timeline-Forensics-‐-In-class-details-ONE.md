@@ -71,6 +71,8 @@ log2timeline.py --parsers 'mactime' --storage-file kape.plaso mft.body #Everythi
 psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(date >= DATETIME('2023-11-01T00:00:00.000') AND date <= DATETIME('2023-12-31T00:00:00.000'))" #everything process and FS related narrowed down to a time between a certain date and time
 ~~~
 
+---
+
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
 
 * **Supertimelines can show specific categories of data in timeline explorer, including but not limited too**
@@ -88,7 +90,9 @@ psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(da
 
 * **Inode in timeline explorer shows the MFT record number on windows and on linux its INODE**
 * **macb in timeline explorer stands for Modified, Accessed, MFTRecordChange, Born(file/directorycreation)**
-  * If a malware drops a new file on the system one of the only macb entries will be is b or maybe M and B
+  * If a malware drops a new file on the system one of the only macb entries will be is b or maybe M and B which would be within fractions of seconds apart from eachother
+
+---
 
 **Bad summary**
 Aquire your evidence
