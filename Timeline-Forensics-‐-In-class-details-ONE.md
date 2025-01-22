@@ -66,4 +66,5 @@ EG:
 ~~~
 log2timeline.py --timezone UTC --parsers 'win7'--storage-file --storage-file kape.plaso /mnt/d/for480/kape/target/e/ 
 log2timeline.py --parsers 'mactime' --storage-file kape.plaso mft.body
+psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(date >= DATETIME('2023-11-01T00:00:00.000') AND date <= DATETIME('2023-12-31T00:00:00.000'))"
 ~~~
