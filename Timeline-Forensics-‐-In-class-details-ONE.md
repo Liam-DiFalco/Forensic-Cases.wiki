@@ -86,6 +86,9 @@ psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(da
 
 * **timeline explorer can filter out quite alot by using the funnel and selecting does not contain "X" and if you do edit filter you can add as many filters as you want like scratch coding**
 
+* **Inode in timeline explorer shows the MFT record number on windows and on linux its INODE**
+* **macb in timeline explorer stands for Modified, Accessed, MFTRecordChange, Born(file/directorycreation)**
+  * If a malware drops a new file on the system one of the only macb entries will be is b or maybe M and B
 
 **Bad summary**
 Aquire your evidence
