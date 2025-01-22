@@ -73,3 +73,9 @@ psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(da
 
 
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
+
+**Bad summary**
+Aquire your evidence
+get a timeline for your MFT - if just inerested in file activity put in mactime
+after aquiring thru Kape target point your target at your Kape results
+you can mount your evidence and point your supertimeline towards the evidence
