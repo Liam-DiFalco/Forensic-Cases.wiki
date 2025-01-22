@@ -48,5 +48,7 @@ sudo sed -i 's/\//\\/g' mft1.csv                 #this is to fix the backwards d
 mactime -d -b mfttimelinefile.body -z UTC 2023-11-01..2023-12-31 > mft2.csv
 ~~~
 
+* We will want to lower the amount of things we are looking that to further reduce our workload 
+
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
 
