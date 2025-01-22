@@ -19,7 +19,7 @@ Start with Arsenal Recon to mount the evidence file
 
 ---
 
-### Using MFTecmd
+### Using MFTecmd [file system only forensics]
 
 * In a windows command prompt:
 ~~~ 
@@ -54,3 +54,14 @@ mactime -d -b mfttimelinefile.body -z UTC 2023-11-01..2023-12-31 > mft2.csv
 database of well known executables that you can blacklist. 
   * NSRL Database of known good executable hashes
     * it is 70 terabytes but has a smaller version that is 2 terabytes in size
+
+
+### Log2timeline.py [filesystem and process timeline]
+* --parsers
+  * the artifacts to be analyzed
+  * can reach from win7 to iOS for specific artifact types to use (jumplist, powershell, recyclebin, etc)
+EG:
+~~~
+log2timeline.py --timezone UTC --parsers 'win7'--storage-file --storage-file kape.plaso /mnt/d/for480/kape/target/e/ 
+log2timeline.py --parsers 'mactime' --storage-file kape.plaso mft.body
+~~~
