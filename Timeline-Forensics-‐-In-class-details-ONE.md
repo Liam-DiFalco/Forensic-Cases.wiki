@@ -84,6 +84,9 @@ psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(da
 
 * **timeline explorer can show hostname and username, neither of which are useful when analyzing windows systems, but are really useful in linux**
 
+* **timeline explorer can filter out quite alot by using the funnel and selecting does not contain "X" and if you do edit filter you can add as many filters as you want like scratch coding**
+
+
 **Bad summary**
 Aquire your evidence
 get a timeline for your MFT - if just inerested in file activity put in mactime
