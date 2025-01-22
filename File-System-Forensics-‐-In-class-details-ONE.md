@@ -31,7 +31,7 @@ mftecmd -f ..\file\to\evidence\$mft --body .\ --body namewhatyouwant.body --blf 
 
 ---
 
-### Using Mactime
+### Using Mactime [LINUX]
 * -b - specifies body files
 * -d - output in csv
 * -z - specify timezone
