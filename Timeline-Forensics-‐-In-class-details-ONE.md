@@ -73,7 +73,7 @@ psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(da
 
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
 
-* **Supertimelines can show specific kinds of data, including but not limited too**
+* **Supertimelines can show specific categories of data in timeline explorer, including but not limited too**
   * File opening
   * Web History
   * Deleted Data
