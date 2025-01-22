@@ -82,6 +82,8 @@ psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(da
   * Folder Opening
   * Logfile
 
+* **timeline explorer can show hostname and username, neither of which are useful when analyzing windows systems, but are really useful in linux**
+
 **Bad summary**
 Aquire your evidence
 get a timeline for your MFT - if just inerested in file activity put in mactime
