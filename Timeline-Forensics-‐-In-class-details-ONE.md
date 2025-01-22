@@ -48,7 +48,9 @@ sudo sed -i 's/\//\\/g' mft1.csv                 #this is to fix the backwards d
 mactime -d -b mfttimelinefile.body -z UTC 2023-11-01..2023-12-31 > mft2.csv
 ~~~
 
-* We will want to lower the amount of things we are looking that to further reduce our workload 
-
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
 
+* We will want to lower the amount of things we are looking that to further reduce our workload, such as signature blacklisting or using a
+database of well known executables that you can blacklist. 
+  * NSRL Database of known good executable hashes
+    * it is 70 terabytes but has a smaller version that is 2 terabytes in size
