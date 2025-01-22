@@ -71,6 +71,14 @@ log2timeline.py --parsers 'mactime' --storage-file kape.plaso mft.body #Everythi
 psort.py --output-time-zone 'UTC' -o l2tcsv -w supertimeline.csv kape.plaso "(date >= DATETIME('2023-11-01T00:00:00.000') AND date <= DATETIME('2023-12-31T00:00:00.000'))" #everything process and FS related narrowed down to a time between a certain date and time
 ~~~
 
+*Supertimelines can show specific kinds of data, including but not limited too
+  * File opening
+  * Web History
+  * Deleted Data
+  * Execution
+  * Device or USB Usage
+  * Folder Opening
+  * Logfile
 
 ## Dump your freshly minted CSV into Eric Zimmermans Timeline Explorer!
 
