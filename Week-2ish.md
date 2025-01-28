@@ -20,13 +20,18 @@ if you see a file that has alot of A-Zs based on the mft entry
 
 Crypt and Decrypt and Sdelete are used alot
 
-
+**Carving**
 
 These images mounted with windows systembypass include an Unallocated space file.
+
 use qphotorec
+
 Select the drive with the unallocated file
+
 select [UNALLOCATED]
+
 Select file format that you want to retrieve or ignore
+
 letter eat
 (also you can check the file slack file as well) 
 
