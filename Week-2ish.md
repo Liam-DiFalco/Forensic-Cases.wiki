@@ -37,4 +37,5 @@ letter eat
 
 Arsenal Image mounter is based as heck
 
-
+# STAY WITHIN SCOPE FOR THESE ASSIGNMENTS DUMBASS
+- FOCUS ON THIS USER AND THEIR ISSUE
